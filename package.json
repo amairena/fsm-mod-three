@@ -1,0 +1,19 @@
+{
+  "name": "fsm-mod-three",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "test": "vitest run",
+  "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "Ari Mairena",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
